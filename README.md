@@ -4,13 +4,14 @@
 [![wemake-python-styleguide](https://img.shields.io/badge/style-wemake-000000.svg)](https://github.com/wemake-services/wemake-python-styleguide)
 ![PyPI - License](https://img.shields.io/pypi/l/documented)
 
-Templated docstrings for Python classes.
+Templated docstrings for Python classes and functions.
 
 ## Features
 
 - Describe your business logic in docstrings of your classes and exceptions;
 - When printing an object or an exception, the library will substitute the placeholders in the docstring text with runtime values,
 - And you (or your user) will see a human-readable text.
+- [Log function calls](docs/templating.md#logging-function-calls) with `@documented` and named parameters.
 
 ## Installation
 

@@ -15,6 +15,21 @@ hide:
 
     You can also access elements of lists and dicts by index, for example: `{self.countries[US]}`, but I wouldn't recommend that. Use a property instead (see below).
 
+## Logging function calls
+
+Use `@documented` from `documented.decorators` to log a message just before a
+function runs. The decorator uses the function's module logger at `INFO` level.
+For an async function the message appears when the coroutine starts running.
+
+{{ run_python_script("examples/log_calls.py") }}
+
+Use parameter names in the template, even for positional arguments. Omitted
+arguments take their default values. Only the fields you include are logged,
+so leave sensitive values out of the template.
+
+When `INFO` is disabled or the function has no docstring, the decorator skips
+formatting. If formatting fails, it logs a warning and still calls the function.
+
 ## Dynamic content
 
 From template, you can't call methods of the object, but you can access its fields and properties. You might find useful:

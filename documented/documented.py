@@ -1,6 +1,5 @@
 import logging
 import textwrap
-from documented.contrib.rich_markdown import Markdown
 
 logger = logging.getLogger(__name__)
 
@@ -35,4 +34,6 @@ class Documented:
 
     def __rich__(self):
         """Represent the object as Markdown."""
+        from documented.contrib.rich_markdown import Markdown  # noqa: WPS433
+
         return Markdown(str(self))
